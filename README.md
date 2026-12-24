@@ -1,6 +1,6 @@
 # ROST
 
-** Hobby operating system written in RUST **
+**Hobby operating system written in RUST**
 
 ROST is an experimental operating system built to explore low-level programming and computer systems in general alongside learning Rust.
 
