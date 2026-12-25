@@ -1,0 +1,9 @@
+# Rust build artifacts
+/target/
+**/target/
+Cargo.lock
+
+# Vim
+*.swp
+*.swo
+*~
