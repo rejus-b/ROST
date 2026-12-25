@@ -5,8 +5,16 @@ edition = "2024"
 
 [dependencies]
 
+# Disable stack unwinding which requires an OS
 [profile.dev]
-panic = "abort"
+panic = "abort" 
 
 [profile.release]
 panic = "abort"
+
+
+# Remove std builds
+[[bin]]
+name = "rost"
+test = false
+bench = false

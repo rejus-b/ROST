@@ -1,7 +1,7 @@
 // main.rs
 
-#![no_std]
-#![no_main]
+#![no_std] // Don't link Rust standard library
+#![no_main] // Disable Rust entry point (retains libc)
 
 use core::panic::PanicInfo;
 
@@ -12,7 +12,7 @@ fn panic(_info: &PanicInfo) -> ! {
 }
 
 // Entry point
-#[unsafe(no_mangle)]
+#[unsafe(no_mangle)] // Don't mangle name on compilation
 pub extern "C" fn _start() -> ! {
     loop {}
 }
